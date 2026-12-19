@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AIMS Management Services provides property management, fix and flip, online store management, NRI and technology services.">
+<title>AIMS Management Services | USA</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#263449;line-height:1.65}
+header{background:#102943;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:29px;font-weight:bold;letter-spacing:3px;color:#e9bd65}
+.logo small{display:block;font-size:11px;letter-spacing:2px;color:white}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
+nav a:hover{color:#e9bd65}
+.hero{background:linear-gradient(120deg,#102943,#24516d);color:white;text-align:center;padding:100px 20px}
+.hero h1{font-size:43px;line-height:1.2;margin:0 auto 20px;max-width:850px}
+.hero p{font-size:18px;max-width:720px;margin:0 auto 30px;color:#e1e8ef}
+.btn{display:inline-block;background:#d5a94f;color:#102943;padding:13px 27px;border-radius:5px;text-decoration:none;font-weight:bold}
+section{padding:70px 8%}
+.heading{text-align:center;margin-bottom:38px}
+.heading h2{font-size:32px;color:#102943;margin-bottom:8px}
+.heading p{color:#687789}
+.intro{max-width:850px;text-align:center;margin:auto}
+.services{background:#f4f7fa}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:23px}
+.card{background:white;padding:27px;border-radius:9px;border:1px solid #e3e8ed;box-shadow:0 5px 18px #1029430b}
+.card .icon{font-size:35px}
+.card h3{color:#173d5b;margin:12px 0}
+.card ul{padding-left:20px;color:#5d6b7b}
+.about{background:#102943;color:white;text-align:center}
+.about h2{color:#e9bd65}
+.about p{max-width:800px;margin:auto}
+.contact{background:#f4f7fa;text-align:center}
+.contact-details{margin:25px auto;font-size:18px}
+.contact a{color:#173d5b;text-decoration:none;font-weight:bold}
+footer{background:#0b1e31;color:#dce5ed;text-align:center;padding:25px;font-size:14px}
+footer a{color:#e9bd65;text-decoration:none}
+@media(max-width:650px){
+header{justify-content:center;text-align:center;gap:15px}
+nav a{display:inline-block;margin:5px;font-size:13px}
+.hero{padding:70px 20px}
+.hero h1{font-size:32px}
+section{padding:50px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">AIMS<small>MANAGEMENT SERVICES</small></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Your Trusted Partner in Management Services</h1>
+<p>Professional turnkey project management and business solutions. We bring your ideas to life through reliable management, dedicated service and innovative solutions.</p>
+<a class="btn" href="#services">Explore Our Services</a>
+</div>
+
+<section id="about">
+<div class="heading">
+<h2>Welcome to AIMS Management Services</h2>
+</div>
+<div class="intro">
+<p>We are an experienced turnkey project management company with years of experience managing diverse projects. Our goal is to provide dependable, comprehensive solutions that help individuals and businesses manage their projects efficiently.</p>
+<p>From property management and online businesses to travel assistance and technology solutions, AIMS is committed to delivering professional services under one roof.</p>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="heading">
+<h2>Our Services</h2>
+<p>Comprehensive solutions designed around your needs.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">🏡</div>
+<h3>Property Management Services</h3>
+<ul>
+<li>Turnkey vacation rental property management.</li>
+<li>Residential rental management in USA and India.</li>
+<li>Property coordination and management support.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="icon">🏗️</div>
+<h3>Fix & Flip</h3>
+<ul>
+<li>Property fix and flip projects.</li>
+<li>Complete project management for property flipping.</li>
+<li>Purchasing supplies, materials, windows and appliances.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="icon">🛒</div>
+<h3>Online Stores</h3>
+<ul>
+<li>Setup and management of online stores.</li>
+<li>Manage online stores for clients.</li>
+<li>Product sourcing and coordination.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="icon">✈️</div>
+<h3>NRI Services</h3>
+<ul>
+<li>International and domestic air travel.</li>
+<li>Hotel, Airbnb and Vrbo bookings.</li>
+<li>Foreign exchange (Forex) assistance.</li>
+<li>International phone and internet services.</li>
+<li>Taxi, bus and rail travel coordination.</li>
+<li>Domestic and international package delivery.</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="icon">💻</div>
+<h3>Technology Services</h3>
+<ul>
+<li>Website building and management.</li>
+<li>IT application development.</li>
+<li>Mobile and web app development.</li>
+<li>Database management services.</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="about">
+<h2>Why Choose AIMS?</h2>
+<p>We bring multiple management solutions together under one roof. Our focus is on professional coordination, dependable service and helping clients simplify their business and project management needs.</p>
+</section>
+
+<section class="contact" id="contact">
+<div class="heading">
+<h2>Contact AIMS</h2>
+<p>Let's discuss your next project. We would love to hear from you.</p>
+</div>
+<div class="contact-details">
+<p>✉️ Email: <a href="mailto:info@aimsusallc.com">info@aimsusallc.com</a></p>
+<p>📞 Phone: <a href="tel:+15513444495">(551) 344-4495</a></p>
+<p>🌐 Website: <a href="https://aimsusallc.com">aimsusallc.com</a></p>
+</div>
+<a class="btn" href="mailto:info@aimsusallc.com?subject=AIMS%20Service%20Inquiry">Send an Inquiry</a>
+</section>
+
+<footer>
+<p>© 2026 AIMS Management Services. All Rights Reserved.</p>
+<p><a href="https://aimsusallc.com">www.aimsusallc.com</a></p>
+</footer>
+
+</body>
+</html>
